@@ -155,7 +155,23 @@ a { color: inherit; }
 .note-bar .back::before { content: ""; display: inline-block; width: 7px; height: 7px; border-left: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); margin-right: 6px; position: relative; top: -1px; }
 .note-bar .dots { letter-spacing: 2px; font-weight: 700; }
 .note h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 8px; }
-.note h2 mark { background: var(--note-mark); padding: 1px 4px; border-radius: 2px; color: inherit; }
+.note h2 mark { color: inherit; padding: 1px 4px; border-radius: 2px; background-color: transparent; background-image: linear-gradient(var(--note-mark), var(--note-mark)); background-repeat: no-repeat; background-size: 0% 100%; background-position: 0 0; transition: background-size .55s cubic-bezier(.2,.8,.2,1) .25s; }
+.note.in h2 mark { background-size: 100% 100%; }
+.note p, .note li { opacity: 0; transform: translateY(6px); transition: opacity .45s ease, transform .45s cubic-bezier(.2,.8,.2,1); }
+.note.in p { opacity: 1; transform: none; transition-delay: .7s; }
+.note.in li { opacity: 1; transform: none; }
+.note.in li:nth-child(1) { transition-delay: 1s; }
+.note.in li:nth-child(2) { transition-delay: 1.25s; }
+.note.in li:nth-child(3) { transition-delay: 1.5s; }
+.note.in li:nth-child(4) { transition-delay: 1.75s; }
+.note li::before { transform: scale(0); transition: transform .35s cubic-bezier(.3,1.6,.5,1); }
+.note li::after { opacity: 0; transition: opacity .2s ease; }
+.note.in li::before { transform: scale(1); }
+.note.in li::after { opacity: 1; }
+.note.in li:nth-child(1)::before { transition-delay: 1.15s; } .note.in li:nth-child(1)::after { transition-delay: 1.35s; }
+.note.in li:nth-child(2)::before { transition-delay: 1.4s; } .note.in li:nth-child(2)::after { transition-delay: 1.6s; }
+.note.in li:nth-child(3)::before { transition-delay: 1.65s; } .note.in li:nth-child(3)::after { transition-delay: 1.85s; }
+.note.in li:nth-child(4)::before { transition-delay: 1.9s; } .note.in li:nth-child(4)::after { transition-delay: 2.1s; }
 .note p { margin: 0 0 8px; }
 .note ul { list-style: none; margin: 8px 0 0; padding: 0; }
 .note li { position: relative; padding-left: 26px; margin: 4px 0; }
@@ -281,6 +297,9 @@ select.field { cursor: pointer; }
   .sel { background-size: 100% 100%; }
   .hl { background-size: 100% 86%; transition: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
+  .note h2 mark { background-size: 100% 100%; transition: none; }
+  .note p, .note li, .note li::after { opacity: 1; transform: none; transition: none; }
+  .note li::before { transform: scale(1); transition: none; }
   .scroll b { animation: none; }
 }
 @media print { .tools, .skip, .nav, .sky, .closer, .scroll { display: none; } .card { break-inside: avoid; } body { background: #fff; } }
