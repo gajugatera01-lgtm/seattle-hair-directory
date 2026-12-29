@@ -25,27 +25,30 @@ const styleChips = STYLE_ORDER.filter(s => used.has(s));
 const plain = n => n.replace(/^@/, "");
 const byRecs = (a, b) => b.mentions - a.mentions || plain(a.name).localeCompare(plain(b.name));
 
+const FOLDER = `<svg class="folder" viewBox="0 0 64 52" aria-hidden="true"><path d="M4 10a4 4 0 0 1 4-4h17l6 6h25a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#5aa2f2"/><path d="M4 19h56v21a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#85c1ff"/></svg>`;
+const SEL = t => `<span class="sel"><i></i>${t}<i></i></span>`;
+
 function links(d) {
   const out = [];
   if (d.platform === "search") {
     const q = d.searchQuery || (d.name.replace(/\s*\(.*\)/, "") + " hair Seattle");
-    out.push(`<a href="https://www.google.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">Search Google for them</a>`);
+    out.push(`<a class="pill" href="https://www.google.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">search google for them</a>`);
     return out.join("");
   }
-  if (d.instagram) out.push(`<a href="https://www.instagram.com/${esc(d.instagram)}/" target="_blank" rel="noopener">Instagram @${esc(d.instagram)}</a>`);
-  if (d.tiktok) out.push(`<a href="https://www.tiktok.com/@${esc(d.tiktok)}" target="_blank" rel="noopener">TikTok @${esc(d.tiktok)}</a>`);
+  if (d.instagram) out.push(`<a class="pill" href="https://www.instagram.com/${esc(d.instagram)}/" target="_blank" rel="noopener">instagram @${esc(d.instagram)}</a>`);
+  if (d.tiktok) out.push(`<a class="pill" href="https://www.tiktok.com/@${esc(d.tiktok)}" target="_blank" rel="noopener">tiktok @${esc(d.tiktok)}</a>`);
   return out.join("");
 }
 
 function card(d) {
   const thin = !!d.alsoMentioned;
   const hay = [d.name, d.instagram, d.tiktok, d.location, d.area, d.booking, d.quote, ...d.styles].filter(Boolean).join(" ");
-  const recs = d.mentions > 1 ? `<p class="recs">Recommended by ${d.mentions} people</p>` : "";
+  const recs = d.mentions > 1 ? `<p class="recs">recommended by ${d.mentions} people</p>` : "";
   const styles = d.styles.length ? `<ul class="styles">${d.styles.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : "";
-  const quote = d.quote ? `<blockquote class="quote">\u201c${esc(d.quote)}\u201d<cite>From the comments</cite></blockquote>` : "";
+  const quote = d.quote ? `<blockquote class="quote">\u201c${esc(d.quote)}\u201d<cite>from the comments</cite></blockquote>` : "";
   const book = d.booking ? `<p class="book"><b>Booking:</b> ${esc(d.booking)}</p>` : "";
   const warn = d.warning ? `<p class="warn">${esc(d.warning)}</p>` : "";
-  return `<article class="card${thin ? " thin" : ""}" id="${d.id}" data-name="${esc(d.name)}" data-area="${esc(d.area)}" data-styles="${esc(d.styles.join("|"))}" data-tags="${esc((d.tags || []).join("|"))}" data-platform="${d.platform}" data-mentions="${d.mentions}" data-thin="${thin ? 1 : 0}" data-hay="${esc(hay)}">
+  return `<article class="card reveal${thin ? " thin" : ""}" id="${d.id}" data-name="${esc(d.name)}" data-area="${esc(d.area)}" data-styles="${esc(d.styles.join("|"))}" data-tags="${esc((d.tags || []).join("|"))}" data-platform="${d.platform}" data-mentions="${d.mentions}" data-thin="${thin ? 1 : 0}" data-hay="${esc(hay)}">
 ${recs}<h3>${esc(d.name)}</h3>
 <p class="where">${esc(d.location)}</p>
 ${styles}${quote}${book}${warn}<div class="links">${links(d)}</div>
@@ -61,7 +64,7 @@ function head({ title, desc, url, extra = "" }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
-<meta name="theme-color" content="#f4efe6">
+<meta name="theme-color" content="#b9d6f6">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Seattle Hair Directory by Gaju">
 <meta property="og:title" content="${esc(title)}">
@@ -73,27 +76,24 @@ function head({ title, desc, url, extra = "" }) {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
 <link rel="stylesheet" href="assets/styles.css">
 ${extra}</head>
 <body>
 <a class="skip" href="#main">Skip to the list</a>
+<div class="sky" aria-hidden="true"></div>
 <div class="wrap">
 `;
 }
 
 function masthead(current) {
   const cur = p => (p === current ? ' aria-current="page"' : "");
-  return `<header class="masthead">
-<a class="brand" href="./">Seattle Hair Directory <span>by Gaju</span></a>
+  return `<header class="top">
+<a class="brand" href="./">Seattle Hair Directory ${SEL("by Gaju")}</a>
 <nav class="nav" aria-label="Site">
-<a href="./"${cur("home")}>The list</a>
-<a href="about.html"${cur("about")}>About</a>
-<a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok</a>
-<a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>
-<a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">Ko-fi</a>
+<a class="pill" href="./"${cur("home")}>home</a>
+<a class="pill" href="./#list">the list</a>
+<a class="pill" href="./#also">also mentioned</a>
+<a class="pill" href="about.html"${cur("about")}>about</a>
 </nav>
 </header>
 `;
@@ -101,24 +101,17 @@ function masthead(current) {
 
 function footer() {
   return `<footer class="foot">
-<div>
-<h4>About this list</h4>
-<p>Every stylist here was recommended by someone in the comments on my TikTok video of the same name. I pulled the names into one place, looked up each profile, and noted what they do, where they are and how to book.</p>
-<p>Recommendations as of ${compiled}. The list isn't updated after that date. <a href="about.html">More about how it was made.</a></p>
-</div>
-<div>
-<h4>Before you book</h4>
-<p>A listing isn't an endorsement, review or guarantee, and I'm not affiliated with or paid by anyone on it. Details came from public profiles and may have changed. Confirm prices, location and policies directly with the stylist, and only pay deposits through their official booking link.</p>
-<p><a href="about.html#disclaimer">Full disclaimer.</a></p>
-</div>
-<div>
-<h4>Made by Gaju</h4>
-<ul>
-<li><a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok @gajunotfound</a></li>
-<li><a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram @gaju.jpeg</a></li>
-<li><a href="https://linktr.ee/gajunotfound" target="_blank" rel="noopener">Everything else</a></li>
-<li><a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">Buy me a coffee on Ko-fi</a></li>
+<p class="madeby reveal">made by <span class="hl">Gaju</span></p>
+<ul class="folders reveal">
+<li><a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">${FOLDER}<span>tiktok<br>@gajunotfound</span></a></li>
+<li><a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">${FOLDER}<span>instagram<br>@gaju.jpeg</span></a></li>
+<li><a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">${FOLDER}<span>buy me<br>a coffee</span></a></li>
+<li><a href="https://linktr.ee/gajunotfound" target="_blank" rel="noopener">${FOLDER}<span>everything<br>else</span></a></li>
+<li><a href="about.html">${FOLDER}<span>about<br>this list</span></a></li>
 </ul>
+<div class="small">
+<p>Every stylist here was recommended by someone in the comments on my TikTok video of the same name. I pulled the names into one place, looked up each profile, and noted what they do, where they are and how to book. Recommendations as of ${compiled}; the list isn't updated after that date.</p>
+<p>A listing isn't an endorsement, review or guarantee, and I'm not affiliated with or paid by anyone on it. Details came from public profiles and may have changed. Confirm prices, location and policies directly with the stylist, and only pay deposits through their official booking link. <a href="about.html#disclaimer">Full disclaimer.</a></p>
 <p>If this list helped you find your person, a coffee is a nice thank you. It goes to me for putting the list together, not to the stylists.</p>
 </div>
 <div class="colophon">
@@ -146,50 +139,66 @@ const jsonld = {
 
 let index = head({ title: `${TITLE} · a directory by Gaju`, desc: DESC, url: SITE + "/", extra: `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` });
 index += masthead("home");
-index += `<section class="hero">
-<div>
-<p class="kicker">A community list for Seattle and the Puget Sound</p>
-<h1>Where Black people are getting their hair done <em>in Seattle.</em></h1>
-</div>
-<div>
-<p class="intro">Every stylist, braider, loctician and barber people recommended in the comments on my video of the same name, in one searchable place. Filter by what you want done and where you live, then tap through to book.</p>
-<dl class="facts">
-<div class="fact"><b>${S.length}</b><span>stylists and shops</span></div>
-<div class="fact"><b>${styleChips.length}</b><span>specialties</span></div>
-<div class="fact"><b>${longDate(data.compiledOn).replace(/, \d{4}$/, "")}</b><span>recommendations as of ${data.compiledOn.slice(0, 4)}</span></div>
-</dl>
-<p class="byline">Compiled by Gaju · <a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a><a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">Ko-fi</a></p>
-</div>
+index += `<section class="hero" id="top">
+<h1><span>where Black people</span><span>are getting their hair done</span><span><em class="hl">in Seattle.</em></span></h1>
+<p class="sub">${SEL("straight from the comments")} one searchable list</p>
+<a class="scroll" href="#start">scroll<b></b></a>
 </section>
-<p class="notice"><b>A note before you scroll.</b> This is a list of what people recommended, not a review site. I'm not affiliated with anyone on it and can't vouch for bookings, deposits or results. Check each stylist's page before you pay anything.</p>
+
+<section class="intro-grid" id="start">
+<div class="reveal">
+<p class="lead">every stylist, braider, loctician and barber people recommended in the comments on my video of the same name, in one place. filter by what you want done and where you live, then tap through to book.</p>
+<ul class="facts">
+<li><b>${S.length}</b> stylists and shops</li>
+<li><b>${styleChips.length}</b> specialties</li>
+<li>as of <b>${compiled.toLowerCase()}</b></li>
+</ul>
+</div>
+<article class="note reveal" aria-label="A note before you scroll">
+<div class="note-bar"><span class="back">Notes</span><span class="dots">&middot;&middot;&middot;</span></div>
+<h2><mark>a note before you scroll</mark></h2>
+<p>this is a list of what people recommended, not a review site.</p>
+<ul>
+<li>i'm not affiliated with anyone on it</li>
+<li>i can't vouch for bookings, deposits or results</li>
+<li>check each stylist's page before you pay anything</li>
+<li>recommendations as of ${compiled.toLowerCase()}, not updated since</li>
+</ul>
+</article>
+</section>
+
+<div class="section-head reveal" id="list">
+<h2 class="h2">the <em class="hl">list</em></h2>
+<p>${main.length} stylists and shops with enough detail to say what they do and where. most recommended first.</p>
+</div>
 
 <div class="tools" role="search" id="main">
 <div class="tools-row">
-<input class="field" id="q" type="search" placeholder="Search a name, handle, style or neighborhood" aria-label="Search stylists">
+<input class="field" id="q" type="search" placeholder="search a name, handle, style or neighborhood" aria-label="Search stylists">
 <select class="field" id="area" aria-label="Area">${AREAS.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select>
 <select class="field" id="sort" aria-label="Sort"><option value="m">Most recommended</option><option value="n">A to Z</option></select>
 </div>
-<div class="tools-row"><span class="lbl">Style</span><div class="chips" id="styles">${styleChips.map(s => `<button type="button" class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(s)}</button>`).join("")}</div></div>
-<div class="tools-row"><span class="lbl">Also</span><div class="chips" id="extras">${EXTRAS.map(([v, t]) => `<button type="button" class="chip" data-e="${v}" aria-pressed="false">${esc(t)}</button>`).join("")}</div><span class="count" id="count">${S.length} stylists</span><button class="clear" id="clear" type="button" hidden>Clear filters</button></div>
+<div class="tools-row"><span class="lbl">style</span><div class="chips" id="styles">${styleChips.map(s => `<button type="button" class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(s)}</button>`).join("")}</div></div>
+<div class="tools-row"><span class="lbl">also</span><div class="chips" id="extras">${EXTRAS.map(([v, t]) => `<button type="button" class="chip" data-e="${v}" aria-pressed="false">${esc(t)}</button>`).join("")}</div><span class="count" id="count">${S.length} stylists</span><button class="clear" id="clear" type="button" hidden>clear filters</button></div>
 </div>
 
-<div class="section-head results-head">
-<h2>Recommended stylists</h2>
-<p>${main.length} stylists and shops with enough detail to say what they do and where. Most recommended first.</p>
-</div>
-<div class="grid" id="grid">
+<div class="grid" id="grid" style="margin-top:18px">
 ${main.map(card).join("\n")}
 </div>
-<p class="empty" id="empty" hidden>No stylists match those filters. Try fewer styles or a different area.</p>
+<p class="empty" id="empty" hidden>no stylists match those filters. try fewer styles or a different area.</p>
 
 <section id="thinSection">
-<div class="section-head">
-<h2>Also mentioned</h2>
-<p>People named these stylists in the comments, but there wasn't enough detail to say what they do or where. Check their page before booking.</p>
+<div class="section-head reveal" id="also">
+<div class="with-folder">${FOLDER}<h2 class="h2">also <em class="hl">mentioned</em></h2></div>
+<p>people named these stylists in the comments, but there wasn't enough detail to say what they do or where. check their page before booking.</p>
 </div>
 <div class="grid thin-grid" id="thin">
 ${thin.map(card).join("\n")}
 </div>
+</section>
+
+<section class="closer reveal">
+<p>that's the list. now go book your person xx</p>
 </section>
 `;
 index += footer();
@@ -202,8 +211,10 @@ fs.writeFileSync(path.join(ROOT, "index.html"), index);
 // ---------- about.html ----------
 let about = head({ title: `About · ${TITLE}`, desc: "How Gaju's Seattle hair directory was put together, what it is and isn't, and the full disclaimer.", url: SITE + "/about.html" });
 about += masthead("about");
-about += `<main class="prose">
-<h1>About this list</h1>
+about += `<section class="page-hero">
+<h1>about this <em class="hl">list</em></h1>
+</section>
+<main class="prose reveal">
 <p class="lede">I made a TikTok asking where Black people in Seattle get their hair done. The comments filled up with names. This site is those names, organized.</p>
 
 <h2>How it was made</h2>
@@ -224,7 +235,7 @@ about += `<main class="prose">
 </main>
 `;
 about += footer();
-about += `</body>\n</html>\n`;
+about += `<script src="assets/app.js" defer></script>\n</body>\n</html>\n`;
 fs.writeFileSync(path.join(ROOT, "about.html"), about);
 
 // ---------- sitemap, robots, CNAME ----------
