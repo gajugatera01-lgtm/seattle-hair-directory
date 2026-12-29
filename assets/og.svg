@@ -1,14 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f4efe6"/>
-  <rect x="72" y="72" width="1056" height="4" fill="#1b1816"/>
-  <rect x="72" y="80" width="1056" height="1" fill="#1b1816"/>
-  <text x="72" y="128" font-family="Georgia, 'Iowan Old Style', serif" font-style="italic" font-size="30" fill="#8a2432">A community list for Seattle and the Puget Sound</text>
-  <text font-family="Georgia, 'Iowan Old Style', serif" font-size="92" letter-spacing="-2" fill="#1b1816">
-    <tspan x="72" y="250">Where Black people are</tspan>
-    <tspan x="72" y="350">getting their hair done</tspan>
-    <tspan x="72" y="450" fill="#8a2432" font-style="italic">in Seattle.</tspan>
-  </text>
-  <rect x="72" y="516" width="1056" height="1" fill="#1b1816"/>
-  <text x="72" y="566" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#5d5650">100 stylists, braiders, locticians and barbers.</text>
-  <text x="1128" y="566" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1b1816">hair.gajugatera.com</text>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9d6f6"/>
+      <stop offset="1" stop-color="#eaf3fc"/>
+    </linearGradient>
+    <radialGradient id="c1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <ellipse cx="190" cy="120" rx="260" ry="80" fill="url(#c1)"/>
+  <ellipse cx="980" cy="90" rx="300" ry="90" fill="url(#c1)"/>
+  <ellipse cx="620" cy="560" rx="420" ry="110" fill="url(#c1)"/>
+  <ellipse cx="80" cy="470" rx="220" ry="80" fill="url(#c1)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="96" letter-spacing="-4" fill="#111">
+    <text x="90" y="230">where Black people are</text>
+    <text x="90" y="335">getting their hair done</text>
+  </g>
+  <rect x="84" y="372" width="530" height="96" fill="#ffe94d"/>
+  <text x="96" y="450" font-family="Times New Roman, Times, serif" font-style="italic" font-size="112" fill="#111">in Seattle.</text>
+  <rect x="640" y="399" width="330" height="38" rx="6" fill="#b5d5fe"/>
+  <rect x="638" y="394" width="3" height="48" fill="#1a73e8"/><circle cx="639.5" cy="392" r="6" fill="#1a73e8"/>
+  <rect x="969" y="399" width="3" height="48" fill="#1a73e8"/><circle cx="970.5" cy="449" r="6" fill="#1a73e8"/>
+  <text x="652" y="427" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#111">straight from the comments</text>
+  <text x="90" y="570" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#4b4f57">100 stylists, braiders, locticians and barbers.</text>
+  <text x="1110" y="570" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#111">hair.gajugatera.com</text>
 </svg>
