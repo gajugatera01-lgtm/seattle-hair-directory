@@ -140,14 +140,14 @@ const jsonld = {
 let index = head({ title: `${TITLE} · a directory by Gaju`, desc: DESC, url: SITE + "/", extra: `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` });
 index += masthead("home");
 index += `<section class="hero" id="top">
-<h1><span>where Black people</span><span>are getting their hair done</span><span><em class="hl">in Seattle.</em></span></h1>
-<p class="sub">${SEL("straight from the comments")} one searchable list</p>
+<h1><span>where <em class="hl">Black people</em></span><span>are getting their hair done in Seattle.</span></h1>
+<p class="sub">coming straight from ${SEL("Seattle natives")} in one searchable list</p>
 <a class="scroll" href="#start">scroll<b></b></a>
 </section>
 
 <section class="intro-grid" id="start">
 <div class="reveal">
-<p class="lead">every stylist, braider, loctician and barber people recommended in the comments on my video of the same name, in one place. filter by what you want done and where you live, then tap through to book.</p>
+<p class="lead">every stylist, braider, loctician and barber people recommended in the comments of one of my videos.</p>
 <ul class="facts">
 <li><b>${S.length}</b> stylists and shops</li>
 <li><b>${styleChips.length}</b> specialties</li>
@@ -169,7 +169,6 @@ index += `<section class="hero" id="top">
 
 <div class="section-head reveal" id="list">
 <h2 class="h2">the <em class="hl">list</em></h2>
-<p>${main.length} stylists and shops with enough detail to say what they do and where. most recommended first.</p>
 </div>
 
 <div class="tools" role="search" id="main">
@@ -195,10 +194,6 @@ ${main.map(card).join("\n")}
 <div class="grid thin-grid" id="thin">
 ${thin.map(card).join("\n")}
 </div>
-</section>
-
-<section class="closer reveal">
-<p>that's the list. now go book your person xx</p>
 </section>
 `;
 index += footer();
