@@ -4,6 +4,9 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
+const hash = f => crypto.createHash("md5").update(fs.readFileSync(path.join(__dirname, f))).digest("hex").slice(0, 8);
+const CSS_V = hash("assets/styles.css"), JS_V = hash("assets/app.js");
 
 const SITE = "https://hair.gajugatera.com";
 const TITLE = "Where Black People Are Getting Their Hair Done in Seattle";
@@ -76,7 +79,7 @@ function head({ title, desc, url, extra = "" }) {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=${CSS_V}">
 ${extra}</head>
 <body>
 <a class="skip" href="#main">Skip to the list</a>
@@ -197,7 +200,7 @@ ${thin.map(card).join("\n")}
 </section>
 `;
 index += footer();
-index += `<script src="assets/app.js" defer></script>
+index += `<script src="assets/app.js?v=${JS_V}" defer></script>
 </body>
 </html>
 `;
@@ -230,7 +233,7 @@ about += `<section class="page-hero">
 </main>
 `;
 about += footer();
-about += `<script src="assets/app.js" defer></script>\n</body>\n</html>\n`;
+about += `<script src="assets/app.js?v=${JS_V}" defer></script>\n</body>\n</html>\n`;
 fs.writeFileSync(path.join(ROOT, "about.html"), about);
 
 // ---------- sitemap, robots, CNAME ----------
