@@ -140,7 +140,7 @@ const jsonld = {
 let index = head({ title: `${TITLE} · a directory by Gaju`, desc: DESC, url: SITE + "/", extra: `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` });
 index += masthead("home");
 index += `<section class="hero" id="top">
-<h1><span>where <em class="hl">Black people</em></span><span>are getting their hair done in Seattle.</span></h1>
+<h1><span>where <em class="hl">Black people</em></span><span>are getting their hair done in <em class="it">Seattle.</em></span></h1>
 <p class="sub">coming straight from ${SEL("Seattle natives")} in one searchable list</p>
 <a class="scroll" href="#start">scroll<b></b></a>
 </section>
