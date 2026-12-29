@@ -1,0 +1,1477 @@
+{
+  "compiledOn": "2026-09-29",
+  "source": "Comments on the TikTok video \"Where Black people are getting their hair done in Seattle\" by @gajunotfound",
+  "stylists": [
+    {
+      "id": "hair-by-ty",
+      "name": "Hair by Ty",
+      "instagram": "hairbytyw",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Sew-ins & weaves",
+        "Braids",
+        "Extensions"
+      ],
+      "booking": "Books open the 25th of each month at 10am PT via beacons.ai/hairbytyw. Deposit required. Come shampooed and blow-dried.",
+      "quote": "for ANYTHING braids & sew-in!",
+      "mentions": 3
+    },
+    {
+      "id": "bianca-binky",
+      "name": "Bianca (Binky)",
+      "instagram": "locsbybianca",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Locs",
+        "Twists",
+        "Men's styles"
+      ],
+      "booking": "DM on Instagram. Bio lists dates she's unavailable.",
+      "quote": "THE BEST",
+      "mentions": 2
+    },
+    {
+      "id": "kiss-the-mirror-natalie-johnson",
+      "name": "Kiss the Mirror (Natalie Johnson)",
+      "instagram": "styledbynataliej",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle, also travels",
+      "styles": [
+        "Braids",
+        "Bridal & events",
+        "Makeup"
+      ],
+      "tags": [
+        "mobile"
+      ],
+      "booking": "kissthemirror.glossgenius.com",
+      "mentions": 1
+    },
+    {
+      "id": "keeper-of-the-crowns-blu",
+      "name": "Keeper of the Crowns (Blu)",
+      "instagram": "keeperofthecrowns",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Capitol Hill · Salon Republic, 401 Broadway E",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "keeperofthecrowns.com",
+      "mentions": 2
+    },
+    {
+      "id": "katie-at-origin-salon-spa",
+      "name": "Katie at Origin Salon Spa",
+      "instagram": "katie.didmy.hair",
+      "platform": "ig",
+      "area": "Eastside",
+      "location": "Redmond · 16450 Redmond Way",
+      "styles": [
+        "Curly cuts",
+        "Color",
+        "Silk press & blowouts"
+      ],
+      "booking": "originsalonspa.com",
+      "mentions": 1
+    },
+    {
+      "id": "monaia-artistry",
+      "name": "Monaia Artistry",
+      "instagram": "monaia.artistry",
+      "platform": "ig",
+      "area": "Tacoma & Pierce",
+      "location": "Tacoma",
+      "styles": [
+        "Silk press & blowouts",
+        "Natural & curly care"
+      ],
+      "booking": "monaiaartistry.as.me",
+      "mentions": 1
+    },
+    {
+      "id": "wolves-den-barbershop",
+      "name": "Wolves Den Barbershop",
+      "instagram": "wolves_den_barbershop",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "South Seattle",
+      "styles": [
+        "Barber & fades",
+        "Kids",
+        "Men's styles"
+      ],
+      "booking": "Appointments 9–2:30, walk-ins 3–6. Closed Tuesdays. Books through theCut.",
+      "quote": "cuts both of my boys' hair",
+      "mentions": 2
+    },
+    {
+      "id": "demonte-sims",
+      "name": "DeMonte Sims",
+      "instagram": "_demontesims",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Barber & fades"
+      ],
+      "booking": "linktr.ee/demontesims",
+      "quote": "highly recommend my guy",
+      "mentions": 1
+    },
+    {
+      "id": "good-vibes-only-barbershop",
+      "name": "Good Vibes Only Barbershop",
+      "instagram": "goodvibesonly_barbershop",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton · 3700 NE 4th St #203",
+      "styles": [
+        "Barber & fades"
+      ],
+      "booking": "styleseat.com/dominickcole",
+      "mentions": 1
+    },
+    {
+      "id": "kevin-flucas",
+      "name": "Kevin Flucas",
+      "instagram": "kevin7577361",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "First Hill · 1026 Madison St",
+      "styles": [
+        "Barber & fades"
+      ],
+      "booking": "Phone listed in his posts: (206) 747-3636",
+      "mentions": 1
+    },
+    {
+      "id": "sal-s-barbershop",
+      "name": "Sal's Barbershop",
+      "instagram": "sals_barbershop206",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Capitol Hill",
+      "styles": [
+        "Barber & fades"
+      ],
+      "booking": "sals-barbershop.com. Barbers include @phillyphill206.",
+      "mentions": 1
+    },
+    {
+      "id": "afro-barber-seattle",
+      "name": "Afro Barber Seattle",
+      "instagram": "afrobarberseattle",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Barber & fades",
+        "Twists",
+        "Braids"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "booking": "Walk in or call. afrobarbershop.com",
+      "mentions": 1
+    },
+    {
+      "id": "sabrina-gray-the-curl-coach",
+      "name": "Sabrina Gray, The Curl Coach",
+      "instagram": "thecurlgardenstudio",
+      "tiktok": "thesabrinagray",
+      "platform": "both",
+      "area": "Tacoma & Pierce",
+      "location": "Milton",
+      "styles": [
+        "Natural & curly care",
+        "Curly cuts",
+        "Locs"
+      ],
+      "booking": "stan.store/TheSabrinaGray",
+      "quote": "recommended for curly cuts on Black hair",
+      "mentions": 2
+    },
+    {
+      "id": "braids-by-hami",
+      "name": "Braids by Hami",
+      "instagram": "braidsby_hami",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Beacon Hill area · 2101 S Grand St",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Men's styles"
+      ],
+      "booking": "hami.glossgenius.com",
+      "quote": "for braids",
+      "mentions": 2
+    },
+    {
+      "id": "kalajula-s-beauty",
+      "name": "Kalajula's Beauty",
+      "instagram": "kalajulasbeauty",
+      "platform": "ig",
+      "area": "North",
+      "location": "Everett · 11632 Hwy 99",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Wigs & installs",
+        "Natural & curly care"
+      ],
+      "booking": "vagaro.com/kalajulasbeauty. Free consultation.",
+      "quote": "fast & professional",
+      "mentions": 1
+    },
+    {
+      "id": "jazzay",
+      "name": "Jazzay",
+      "instagram": "jazzay_d",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Home-based · Seattle, Renton, Kent",
+      "styles": [
+        "Braids",
+        "Silk press & blowouts"
+      ],
+      "booking": "DM for pricing.",
+      "quote": "fast, and includes wash and condition",
+      "mentions": 1
+    },
+    {
+      "id": "seattle-braids",
+      "name": "Seattle Braids",
+      "instagram": "seattlebraids",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle · home studio",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "seattlebraidsbooking.as.me",
+      "mentions": 1
+    },
+    {
+      "id": "melrose-stylez",
+      "name": "Melrose Stylez",
+      "instagram": "_melrosestylez",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Tukwila · Sola Salons",
+      "styles": [
+        "Braids",
+        "Twists",
+        "Locs",
+        "Natural & curly care",
+        "Men's styles"
+      ],
+      "booking": "melrosestylezstudios.glossgenius.com",
+      "quote": "protective styles and locs, prices listed",
+      "mentions": 1
+    },
+    {
+      "id": "braids-by-c-g",
+      "name": "Braids by C.G",
+      "instagram": "braidsbyc.g",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle, travels to you",
+      "styles": [
+        "Braids"
+      ],
+      "tags": [
+        "mobile",
+        "budget"
+      ],
+      "booking": "DM to book.",
+      "quote": "is a traveling stylist",
+      "mentions": 1
+    },
+    {
+      "id": "bella-nest-hair",
+      "name": "Bella Nest Hair",
+      "instagram": "bella_nest_hair",
+      "platform": "ig",
+      "area": "Eastside",
+      "location": "Bellevue · home-based",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Twists"
+      ],
+      "booking": "$25 non-refundable deposit.",
+      "mentions": 1
+    },
+    {
+      "id": "hair-salon-by-fatima",
+      "name": "Hair Salon by Fatima",
+      "instagram": "hairsalonbyfatima",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Braids",
+        "Twists",
+        "Kids",
+        "Men's styles"
+      ],
+      "booking": "DM for prices. Phone on her logo: (425) 533-7614",
+      "quote": "has been doing my braids and she's AMAZING",
+      "mentions": 1
+    },
+    {
+      "id": "hair-by-nae",
+      "name": "Hair by Nae",
+      "instagram": "hair_by_naeeeee",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton",
+      "styles": [
+        "Braids",
+        "Silk press & blowouts",
+        "Sew-ins & weaves",
+        "Men's styles"
+      ],
+      "booking": "hairbynae4.booksy.com",
+      "quote": "for my Renton girlies",
+      "mentions": 1
+    },
+    {
+      "id": "the-raw-affect",
+      "name": "The Raw Affect",
+      "instagram": "therawaffect",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Braids",
+        "Sew-ins & weaves",
+        "Kids"
+      ],
+      "booking": "linktr.ee/therawaffect",
+      "mentions": 1
+    },
+    {
+      "id": "hair-by-shakirah",
+      "name": "Hair by Shakirah",
+      "instagram": "hairbyshakirah",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "North Seattle · salon & travel",
+      "styles": [
+        "Braids",
+        "Twists",
+        "Bridal & events"
+      ],
+      "tags": [
+        "mobile"
+      ],
+      "booking": "DM to book. Licensed cosmetologist.",
+      "mentions": 1
+    },
+    {
+      "id": "beauty-by-lashawn",
+      "name": "Beauty by Lashawn",
+      "instagram": "beauty_bylashawn",
+      "tiktok": "beautybylashawn",
+      "platform": "both",
+      "area": "South King County",
+      "location": "Federal Way (per her TikTok)",
+      "styles": [
+        "Sew-ins & weaves",
+        "Silk press & blowouts",
+        "Extensions"
+      ],
+      "booking": "vagaro.com/beautybylashawn",
+      "quote": "does the BEST sew-ins… lays it down",
+      "mentions": 4
+    },
+    {
+      "id": "evera-collective",
+      "name": "Evera Collective",
+      "instagram": "evera.collective",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Extensions",
+        "Sew-ins & weaves"
+      ],
+      "booking": "evera-collective.com",
+      "mentions": 1
+    },
+    {
+      "id": "heir-studios",
+      "name": "Heir Studios",
+      "instagram": "_heirstudios",
+      "platform": "ig",
+      "area": "Eastside",
+      "location": "Bellevue",
+      "styles": [
+        "Extensions",
+        "Sew-ins & weaves",
+        "Silk press & blowouts"
+      ],
+      "booking": "stan.store/heirstudios",
+      "mentions": 1
+    },
+    {
+      "id": "good-hair-salon",
+      "name": "Good Hair Salon",
+      "instagram": "goodhairsalonseattle",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle · Black-owned salon",
+      "styles": [
+        "Natural & curly care",
+        "Locs",
+        "Braids",
+        "Twists"
+      ],
+      "booking": "Book online at goodhairsalon.com",
+      "quote": "friendly, amazing prices, and you can book online",
+      "warning": "The salon warns about scammers taking Cash App deposits in its name. Book through its website.",
+      "mentions": 4
+    },
+    {
+      "id": "vasuda-salon",
+      "name": "Vasuda Salon",
+      "instagram": "vasudasalon",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle · curl experts, 30+ years",
+      "styles": [
+        "Curly cuts",
+        "Natural & curly care",
+        "Hair loss & treatments"
+      ],
+      "booking": "vasudasalon.com",
+      "quote": "a great option for keratin treatments",
+      "mentions": 3
+    },
+    {
+      "id": "uplifted-beauty-lounge",
+      "name": "Uplifted Beauty Lounge",
+      "instagram": "mscece_89",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton",
+      "styles": [
+        "Hair loss & treatments",
+        "Natural & curly care",
+        "Extensions",
+        "Silk press & blowouts"
+      ],
+      "booking": "upliftedbeautylounge.as.me. Certified hair loss practitioner.",
+      "quote": "for natural hair in Renton",
+      "mentions": 2
+    },
+    {
+      "id": "dasha",
+      "name": "Dasha",
+      "instagram": "dooda_didit",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Kent",
+      "styles": [
+        "Braids",
+        "Men's styles",
+        "Silk press & blowouts"
+      ],
+      "booking": "Book now button on her Instagram.",
+      "mentions": 1
+    },
+    {
+      "id": "riley-hair-chantelle",
+      "name": "Riley Hair (Chantelle)",
+      "instagram": "riley.hair.inc",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle & LA",
+      "styles": [
+        "Color",
+        "Curly cuts"
+      ],
+      "booking": "Booking link in bio (Boulevard).",
+      "mentions": 1
+    },
+    {
+      "id": "prolific-hair-design",
+      "name": "Prolific Hair Design",
+      "instagram": "prolifichairdesign",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Des Moines · 22308 Marine View Dr",
+      "styles": [
+        "Silk press & blowouts",
+        "Locs",
+        "Wigs & installs",
+        "Barber & fades",
+        "Color"
+      ],
+      "booking": "(206) 354-2028 · styleseat.com/WilliamDemps",
+      "mentions": 1
+    },
+    {
+      "id": "j-monique-creations",
+      "name": "J'Monique Creations",
+      "instagram": "jmonique_creations",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Sew-ins & weaves",
+        "Bridal & events"
+      ],
+      "booking": "jmoniquecreations.com",
+      "mentions": 1
+    },
+    {
+      "id": "foxycut-salon",
+      "name": "Foxycut Salon",
+      "instagram": "foxycut",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Georgetown",
+      "styles": [
+        "Color",
+        "Curly cuts",
+        "Braids"
+      ],
+      "booking": "bio.site/foxycut",
+      "mentions": 1
+    },
+    {
+      "id": "royal-roots-rigat",
+      "name": "Royal Roots (Rigat)",
+      "instagram": "royalroots",
+      "tiktok": "myroyalroots",
+      "platform": "both",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Natural & curly care",
+        "Braids",
+        "Locs",
+        "Sew-ins & weaves",
+        "Bridal & events"
+      ],
+      "booking": "Email via Instagram.",
+      "mentions": 1
+    },
+    {
+      "id": "cheruh-s-bloom",
+      "name": "Cheruh's Bloom",
+      "instagram": "cheruhs_bloom",
+      "platform": "ig",
+      "area": "North",
+      "location": "Lynnwood",
+      "styles": [
+        "Braids",
+        "Locs"
+      ],
+      "booking": "linktr.ee/cheruhsbloom",
+      "quote": "you will never go wrong… I highly recommend",
+      "mentions": 2
+    },
+    {
+      "id": "luxury-styled",
+      "name": "Luxury Styled",
+      "instagram": "luxurystyled",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle · Mon–Sat",
+      "styles": [
+        "Sew-ins & weaves",
+        "Wigs & installs"
+      ],
+      "booking": "luxurystyled.setmore.com",
+      "mentions": 2
+    },
+    {
+      "id": "tina-your-stylist-s-favorite-stylist",
+      "name": "Tina (Your Stylist's Favorite Stylist)",
+      "instagram": "tinadidthat_",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Sew-ins & weaves",
+        "Extensions",
+        "Bridal & events"
+      ],
+      "booking": "linktr.ee/tinadidthat. Hair included.",
+      "quote": "should be on this list!",
+      "mentions": 1
+    },
+    {
+      "id": "effortless-crownz-nai",
+      "name": "Effortless Crownz (Nai)",
+      "instagram": "effortless_bynai",
+      "platform": "ig",
+      "area": "Mobile",
+      "location": "Mobile stylist",
+      "styles": [
+        "Braids",
+        "Kids",
+        "Men's styles"
+      ],
+      "tags": [
+        "mobile"
+      ],
+      "booking": "effortlesscrownz.glossgenius.com. Deposit required.",
+      "quote": "great with the kids especially",
+      "mentions": 1
+    },
+    {
+      "id": "liv",
+      "name": "Liv",
+      "instagram": "iamlivhair",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Curly cuts",
+        "Color",
+        "Extensions",
+        "Hair loss & treatments"
+      ],
+      "booking": "iamlivhair.com",
+      "mentions": 2
+    },
+    {
+      "id": "hair-bender-at-vasuda",
+      "name": "Hair Bender at Vasuda",
+      "instagram": "cosmo.dreamz",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle · Vasuda Salon",
+      "styles": [
+        "Curly cuts",
+        "Natural & curly care",
+        "Braids",
+        "Color"
+      ],
+      "booking": "vasudasalon.com/artists",
+      "mentions": 1
+    },
+    {
+      "id": "personal-touch-barbershop",
+      "name": "Personal Touch Barbershop",
+      "instagram": "personaltouch_barbershop",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton · 355 Rainier Ave N",
+      "styles": [
+        "Barber & fades"
+      ],
+      "booking": "personaltouchbarbershop.com",
+      "mentions": 1
+    },
+    {
+      "id": "jerbarco-arnold-barger",
+      "name": "Jerbarco (Arnold Barger)",
+      "instagram": "artistrybyarnoldbargerhair",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Locs",
+        "Natural & curly care"
+      ],
+      "booking": "welovetexture.com · artistryab@outlook.com",
+      "mentions": 1
+    },
+    {
+      "id": "kera-blunt-beauty",
+      "name": "Kera-Blunt Beauty",
+      "instagram": "kerablunt_beauty_llc",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton · Sola Salons, Renton Landing Suite 26",
+      "styles": [
+        "Braids",
+        "Sew-ins & weaves",
+        "Locs",
+        "Wigs & installs"
+      ],
+      "booking": "kerabluntbeauty.com · (256) 694-7479",
+      "mentions": 1
+    },
+    {
+      "id": "braveheart-beauty-spot",
+      "name": "Braveheart Beauty Spot",
+      "instagram": "braveheartbeautyspot",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Silk press & blowouts",
+        "Braids"
+      ],
+      "booking": "braveheartbeautyspot.as.me",
+      "mentions": 1
+    },
+    {
+      "id": "nuru-luxe-beauty",
+      "name": "Nuru Luxe Beauty",
+      "instagram": "nuruluxebeauty",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Southcenter",
+      "styles": [
+        "Sew-ins & weaves",
+        "Extensions",
+        "Braids",
+        "Locs",
+        "Relaxers"
+      ],
+      "booking": "nuruluxebeauty.glossgenius.com",
+      "mentions": 1
+    },
+    {
+      "id": "jax-lola-barber-braiding",
+      "name": "Jax & Lola Barber & Braiding",
+      "instagram": "jaxandlolaseattle",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle · walk-ins welcome",
+      "styles": [
+        "Barber & fades",
+        "Braids"
+      ],
+      "booking": "jaxandlola.com · (206) 915-5895. Cuts for every texture and identity.",
+      "quote": "heard good things",
+      "mentions": 1
+    },
+    {
+      "id": "michelle-mimi-lee",
+      "name": "Michelle MiMi Lee",
+      "instagram": "mimis__styles",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Braids",
+        "Natural & curly care"
+      ],
+      "booking": "michellemimilee.glossgenius.com. Work page: @naturallegacies.",
+      "quote": "the only natural braider to go to",
+      "mentions": 1
+    },
+    {
+      "id": "blessed-hands-by-kendra",
+      "name": "Blessed Hands by Kendra",
+      "instagram": "blessedhandsbykendra",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "South Seattle",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Sew-ins & weaves",
+        "Silk press & blowouts"
+      ],
+      "booking": "Call or text (206) 276-8603",
+      "mentions": 1
+    },
+    {
+      "id": "naomi-whip-my-hair",
+      "name": "Naomi Whip My Hair",
+      "instagram": "naomiwhipmyhair",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Rainier Valley · 5721 Rainier Ave S",
+      "styles": [
+        "Silk press & blowouts",
+        "Locs",
+        "Braids",
+        "Natural & curly care"
+      ],
+      "booking": "Call or text (206) 551-2886",
+      "quote": "is amazing!",
+      "mentions": 1
+    },
+    {
+      "id": "rain-city-barbershop",
+      "name": "Rain City Barbershop",
+      "instagram": "raincitybarbers",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "West Seattle",
+      "styles": [
+        "Barber & fades"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "booking": "$40 walk-in special. Call for wait times: (206) 535-6658",
+      "mentions": 1
+    },
+    {
+      "id": "barber-beans",
+      "name": "Barber Beans",
+      "instagram": "barber__beans",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Barber & fades"
+      ],
+      "booking": "Book now button on Instagram.",
+      "mentions": 1
+    },
+    {
+      "id": "myam-at-esme-salon",
+      "name": "Myam at Esmè Salon",
+      "instagram": "esme.by.myam",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Silk press & blowouts",
+        "Hair loss & treatments"
+      ],
+      "booking": "Links in bio. Salon: @esmesalonseattle",
+      "mentions": 1
+    },
+    {
+      "id": "gnagna-s-beauty",
+      "name": "Gnagna's Beauty",
+      "instagram": "gnagnasbeauty",
+      "tiktok": "gnagnasbeauty",
+      "platform": "both",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Braids",
+        "Makeup",
+        "Bridal & events"
+      ],
+      "mentions": 1
+    },
+    {
+      "id": "hilra-preston",
+      "name": "Hilra Preston",
+      "instagram": "beauty_frenzy",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Makeup"
+      ],
+      "booking": "beauty.frenzyy@gmail.com",
+      "quote": "the best stylist in Seattle if you want your hair done right",
+      "mentions": 1
+    },
+    {
+      "id": "michelle-ellington-delgado",
+      "name": "Michelle Ellington Delgado",
+      "instagram": "michelleellington_company",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Wigs & installs"
+      ],
+      "booking": "Contact info on Instagram.",
+      "quote": "makes custom wigs by hand",
+      "mentions": 1
+    },
+    {
+      "id": "nay-did-that",
+      "name": "Nay Did That",
+      "instagram": "naydidthatt_",
+      "platform": "ig",
+      "area": "Eastside",
+      "location": "Duvall · welcomes clients from all areas",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "Booking link in bio (Acuity).",
+      "mentions": 1
+    },
+    {
+      "id": "rebelle-studios",
+      "name": "Rebelle Studios",
+      "instagram": "rebellestudios.co",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Pioneer Square",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Twists",
+        "Sew-ins & weaves"
+      ],
+      "booking": "Retwists advertised at $65.",
+      "mentions": 1
+    },
+    {
+      "id": "stacey-styles",
+      "name": "Stacey Styles",
+      "instagram": "_staceystyles_",
+      "tiktok": "_staceystyles_",
+      "platform": "both",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Wigs & installs"
+      ],
+      "booking": "Books open the 25th of each month at 12pm. StaceyStylesLLC.as.me",
+      "quote": "best installs",
+      "mentions": 1
+    },
+    {
+      "id": "veronica-at-note-hair-studio",
+      "name": "Veronica at Note Hair Studio",
+      "tiktok": "veronicainness",
+      "platform": "tt",
+      "area": "Seattle",
+      "location": "Seattle · Salon Republic",
+      "styles": [
+        "Silk press & blowouts",
+        "Color",
+        "Extensions",
+        "Hair loss & treatments"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "booking": "Text (206) 843-2990 · notehairstudio.com. $35 blowouts, curly hair included.",
+      "quote": "found her on TikTok and have been several times",
+      "mentions": 1
+    },
+    {
+      "id": "qdoja",
+      "name": "QDoja",
+      "tiktok": "qdojastyles",
+      "platform": "tt",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Locs",
+        "Braids"
+      ],
+      "booking": "qdojastyles.com",
+      "mentions": 1
+    },
+    {
+      "id": "styled-by-mara",
+      "name": "Styled by Mara",
+      "instagram": "styledbymaraaa",
+      "tiktok": "mara.moneyyy",
+      "platform": "both",
+      "area": "Seattle",
+      "location": "Capitol Hill",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "DM on Instagram.",
+      "quote": "She's amazing",
+      "mentions": 2
+    },
+    {
+      "id": "the-hair-trap",
+      "name": "The Hair Trap",
+      "tiktok": "the.hair.trap222",
+      "platform": "tt",
+      "area": "South King County",
+      "location": "Federal Way",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "thehairtrap222.as.me. Instagram: @hai.rbymary",
+      "quote": "also a great spot!",
+      "mentions": 1
+    },
+    {
+      "id": "restora-natural-hair-studio",
+      "name": "Restora Natural Hair Studio",
+      "tiktok": "r3stora",
+      "platform": "tt",
+      "area": "North",
+      "location": "Lynnwood",
+      "styles": [
+        "Natural & curly care",
+        "Curly cuts",
+        "Locs"
+      ],
+      "booking": "linktr.ee/RestoraCO",
+      "mentions": 1
+    },
+    {
+      "id": "house-of-pretty-hailey",
+      "name": "House of Pretty (Hailey)",
+      "tiktok": "therealhouseofprettyllc",
+      "platform": "tt",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Wigs & installs",
+        "Sew-ins & weaves"
+      ],
+      "booking": "beacons.ai/houseofprettyllc",
+      "warning": "Says this is her only account and warns of fake pages.",
+      "mentions": 1
+    },
+    {
+      "id": "the-joy-effect",
+      "name": "The Joy Effect",
+      "instagram": "theejoyeffect",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in the comments",
+      "styles": [
+        "Braids",
+        "Sew-ins & weaves"
+      ],
+      "quote": "for anything braids, ponytails, quick weave. Provides shampoo & all too well",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "kissed-by-can",
+      "name": "Kissed by Can",
+      "instagram": "kissedbycan",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in the comments",
+      "styles": [
+        "Silk press & blowouts",
+        "Sew-ins & weaves"
+      ],
+      "quote": "does my silk presses and she's about to do my next weave",
+      "mentions": 2,
+      "alsoMentioned": true
+    },
+    {
+      "id": "braids-by-kelebet",
+      "name": "Braids by Kelebet",
+      "instagram": "braidsbykelebet",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in the comments",
+      "styles": [
+        "Braids"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "quote": "great prices for braids",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "hair-by-danielle-alexis",
+      "name": "Hair by Danielle Alexis",
+      "instagram": "hairbydaniellealexis",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in the comments",
+      "styles": [
+        "Color"
+      ],
+      "quote": "for coloring services",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "beauty-by-aghate",
+      "name": "Beauty by Aghate",
+      "instagram": "beautybyaghate",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in the comments",
+      "styles": [
+        "Wigs & installs"
+      ],
+      "quote": "lace frontal ponytails",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "hairtoat",
+      "name": "@hairtoat",
+      "instagram": "hairtoat",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "fulera",
+      "name": "Fulera",
+      "instagram": "the_sherub",
+      "platform": "ig",
+      "area": "Mobile",
+      "location": "Mobile braider, comes to you",
+      "styles": [
+        "Braids"
+      ],
+      "tags": [
+        "mobile",
+        "budget"
+      ],
+      "booking": "Business line: +1 (253) 413-7189",
+      "quote": "I try any hairstyle I think of from her",
+      "mentions": 1
+    },
+    {
+      "id": "meklit-hair-salon-helen",
+      "name": "Meklit Hair Salon (Helen)",
+      "platform": "search",
+      "area": "Not listed",
+      "location": "Name only in the comments (also spelled Melkit)",
+      "styles": [
+        "Sew-ins & weaves"
+      ],
+      "quote": "went there twice to refresh my sew-in and Helen did a great job",
+      "mentions": 2,
+      "alsoMentioned": true
+    },
+    {
+      "id": "caprice-jones-at-salon-divas",
+      "name": "Caprice Jones at Salon Divas",
+      "instagram": "stylesbycaprice",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Belltown · Salon Divas",
+      "styles": [
+        "Sew-ins & weaves",
+        "Silk press & blowouts"
+      ],
+      "booking": "DM or check the booking link on her Instagram.",
+      "quote": "amazing! I can not recommend her enough",
+      "mentions": 1
+    },
+    {
+      "id": "natur-ale-connections-ashanti-collins",
+      "name": "Natur'Ale Connections (Ashanti Collins)",
+      "instagram": "naturaleconnections",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Federal Way",
+      "styles": [
+        "Locs"
+      ],
+      "booking": "Master loctician. DM or call for the consultation questionnaire. A consultation is required for all new clients before booking.",
+      "quote": "For locs!",
+      "mentions": 1
+    },
+    {
+      "id": "abyssinian-salon-ms-mini",
+      "name": "Abyssinian Salon (Ms Mini)",
+      "platform": "search",
+      "area": "South King County",
+      "location": "Renton & Kent",
+      "styles": [
+        "Natural & curly care",
+        "Silk press & blowouts",
+        "Hair loss & treatments"
+      ],
+      "quote": "Ms Mini is amazing… wash, treatment and blow-dry. She is a trichologist also",
+      "searchQuery": "Abyssinian hair salon Renton Kent WA",
+      "mentions": 1
+    },
+    {
+      "id": "texture-salon",
+      "name": "Texture Salon",
+      "platform": "search",
+      "area": "Seattle",
+      "location": "International District",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Silk press & blowouts",
+        "Natural & curly care"
+      ],
+      "quote": "by far the best hair salon I've ever been to",
+      "searchQuery": "Texture salon International District Seattle",
+      "mentions": 3
+    },
+    {
+      "id": "ainthestylist",
+      "name": "@ainthestylist",
+      "instagram": "ainthestylist",
+      "platform": "ig",
+      "area": "Seattle",
+      "location": "Seattle (self-listed in the comments)",
+      "styles": [
+        "Locs"
+      ],
+      "booking": "Retwists, loc installs and styling. Booking link in bio.",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "sarabiasstop",
+      "name": "@sarabiasstop",
+      "instagram": "sarabiasstop",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton",
+      "styles": [
+        "Locs",
+        "Braids",
+        "Sew-ins & weaves"
+      ],
+      "quote": "All around service. Amazing work.",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "onyxnailstudio",
+      "name": "@onyxnailstudio_",
+      "instagram": "onyxnailstudio_",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in the comments",
+      "styles": [
+        "Natural & curly care",
+        "Extensions"
+      ],
+      "quote": "for hair and nails, natural or extensions",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "urban-coils",
+      "name": "Urban Coils",
+      "platform": "search",
+      "area": "Not listed",
+      "location": "Name only in the comments",
+      "styles": [
+        "Natural & curly care"
+      ],
+      "quote": "highly recommend for natural hair",
+      "searchQuery": "Urban Coils natural hair Seattle",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "lidiaksalon",
+      "name": "@lidiaksalon",
+      "instagram": "lidiaksalon",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "erica-michelle-beauty",
+      "name": "@erica_michelle_beauty",
+      "instagram": "erica_michelle_beauty",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "torriewilliams",
+      "name": "@torriewilliams_",
+      "instagram": "torriewilliams_",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "hairbyprettymya",
+      "name": "@hairbyprettymya",
+      "instagram": "hairbyprettymya",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "touchedbysidnie",
+      "name": "@touchedbysidnie",
+      "instagram": "touchedbysidnie",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "quote": "should be on that list",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "mysvision1",
+      "name": "@mysvision1",
+      "instagram": "mysvision1",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "zaiagabrielle",
+      "name": "@zaiagabrielle",
+      "instagram": "zaiagabrielle",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "quote": "the GOAT",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "sagethomas",
+      "name": "@_sagethomas",
+      "instagram": "_sagethomas",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [
+        "Locs"
+      ],
+      "quote": "loc shop",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "princesscuts253",
+      "name": "@princesscuts253_",
+      "instagram": "princesscuts253_",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [
+        "Locs"
+      ],
+      "quote": "does my locs",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "velmatappin",
+      "name": "@velmatappin",
+      "instagram": "velmatappin",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [
+        "Locs"
+      ],
+      "quote": "suggested for micro locs",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "mickeymick1988",
+      "name": "@mickeymick1988",
+      "instagram": "mickeymick1988",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "nyeshalivingston",
+      "name": "@nyeshalivingston",
+      "instagram": "nyeshalivingston",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "michellelestark",
+      "name": "@michellelestark",
+      "instagram": "michellelestark",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "dayemaker-lashaun-daye",
+      "name": "@dayemaker (LaShaun Daye)",
+      "instagram": "dayemaker",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "quote": "amazing at short hair too",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "hairbyniq",
+      "name": "Hairbyniq",
+      "tiktok": "hairbyniq",
+      "platform": "tt",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "quote": "can't have a list without her",
+      "mentions": 2,
+      "alsoMentioned": true
+    },
+    {
+      "id": "mastered-by-miyoko",
+      "name": "Mastered By Miyoko",
+      "platform": "search",
+      "area": "Seattle",
+      "location": "Central and Mane salon, Central District",
+      "styles": [
+        "Curly cuts"
+      ],
+      "quote": "She is the best",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "hair-by-dee",
+      "name": "Hair by Dee",
+      "platform": "search",
+      "area": "North",
+      "location": "Shoreline",
+      "styles": [],
+      "quote": "for styles",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "house-of-knotless",
+      "name": "House of Knotless",
+      "platform": "search",
+      "area": "Seattle",
+      "location": "Capitol Hill",
+      "styles": [
+        "Braids"
+      ],
+      "mentions": 1,
+      "alsoMentioned": true
+    }
+  ]
+}
