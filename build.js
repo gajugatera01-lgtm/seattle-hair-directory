@@ -1,0 +1,240 @@
+#!/usr/bin/env node
+// Builds index.html, about.html, sitemap.xml and robots.txt from data/stylists.json.
+// Run: node build.js
+"use strict";
+const fs = require("fs");
+const path = require("path");
+
+const SITE = "https://hair.gajugatera.com";
+const TITLE = "Where Black People Are Getting Their Hair Done in Seattle";
+const DESC = "A community directory of Black stylists, braiders, locticians and barbers in Seattle and the Puget Sound, compiled from recommendations on Gaju's TikTok. Search by style and area, then book directly.";
+const ROOT = __dirname;
+const data = JSON.parse(fs.readFileSync(path.join(ROOT, "data/stylists.json"), "utf8"));
+const S = data.stylists;
+
+const STYLE_ORDER = ["Braids", "Locs", "Twists", "Silk press & blowouts", "Sew-ins & weaves", "Wigs & installs", "Extensions", "Natural & curly care", "Curly cuts", "Color", "Relaxers", "Barber & fades", "Kids", "Men's styles", "Bridal & events", "Hair loss & treatments", "Makeup"];
+const AREAS = [["all", "All areas"], ["Seattle", "Seattle"], ["South King County", "South King County (Renton, Kent, Tukwila, Des Moines, Federal Way)"], ["Eastside", "Eastside (Bellevue, Redmond, Duvall)"], ["North", "North (Shoreline, Lynnwood, Everett)"], ["Tacoma & Pierce", "Tacoma & Pierce County"], ["Mobile", "Mobile / comes to you"], ["Not listed", "Location not listed"]];
+const EXTRAS = [["ig", "On Instagram"], ["tt", "On TikTok"], ["mobile", "Travels to you"], ["budget", "Budget-friendly"]];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const longDate = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const compiled = longDate(data.compiledOn);
+
+const used = new Set(S.flatMap(d => d.styles));
+const styleChips = STYLE_ORDER.filter(s => used.has(s));
+const plain = n => n.replace(/^@/, "");
+const byRecs = (a, b) => b.mentions - a.mentions || plain(a.name).localeCompare(plain(b.name));
+
+function links(d) {
+  const out = [];
+  if (d.platform === "search") {
+    const q = d.searchQuery || (d.name.replace(/\s*\(.*\)/, "") + " hair Seattle");
+    out.push(`<a href="https://www.google.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">Search Google for them</a>`);
+    return out.join("");
+  }
+  if (d.instagram) out.push(`<a href="https://www.instagram.com/${esc(d.instagram)}/" target="_blank" rel="noopener">Instagram @${esc(d.instagram)}</a>`);
+  if (d.tiktok) out.push(`<a href="https://www.tiktok.com/@${esc(d.tiktok)}" target="_blank" rel="noopener">TikTok @${esc(d.tiktok)}</a>`);
+  return out.join("");
+}
+
+function card(d) {
+  const thin = !!d.alsoMentioned;
+  const hay = [d.name, d.instagram, d.tiktok, d.location, d.area, d.booking, d.quote, ...d.styles].filter(Boolean).join(" ");
+  const recs = d.mentions > 1 ? `<p class="recs">Recommended by ${d.mentions} people</p>` : "";
+  const styles = d.styles.length ? `<ul class="styles">${d.styles.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : "";
+  const quote = d.quote ? `<blockquote class="quote">\u201c${esc(d.quote)}\u201d<cite>From the comments</cite></blockquote>` : "";
+  const book = d.booking ? `<p class="book"><b>Booking:</b> ${esc(d.booking)}</p>` : "";
+  const warn = d.warning ? `<p class="warn">${esc(d.warning)}</p>` : "";
+  return `<article class="card${thin ? " thin" : ""}" id="${d.id}" data-name="${esc(d.name)}" data-area="${esc(d.area)}" data-styles="${esc(d.styles.join("|"))}" data-tags="${esc((d.tags || []).join("|"))}" data-platform="${d.platform}" data-mentions="${d.mentions}" data-thin="${thin ? 1 : 0}" data-hay="${esc(hay)}">
+${recs}<h3>${esc(d.name)}</h3>
+<p class="where">${esc(d.location)}</p>
+${styles}${quote}${book}${warn}<div class="links">${links(d)}</div>
+</article>`;
+}
+
+function head({ title, desc, url, extra = "" }) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+<meta name="theme-color" content="#f4efe6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seattle Hair Directory by Gaju">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+${extra}</head>
+<body>
+<a class="skip" href="#main">Skip to the list</a>
+<div class="wrap">
+`;
+}
+
+function masthead(current) {
+  const cur = p => (p === current ? ' aria-current="page"' : "");
+  return `<header class="masthead">
+<a class="brand" href="./">Seattle Hair Directory <span>by Gaju</span></a>
+<nav class="nav" aria-label="Site">
+<a href="./"${cur("home")}>The list</a>
+<a href="about.html"${cur("about")}>About</a>
+<a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok</a>
+<a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">Ko-fi</a>
+</nav>
+</header>
+`;
+}
+
+function footer() {
+  return `<footer class="foot">
+<div>
+<h4>About this list</h4>
+<p>Every stylist here was recommended by someone in the comments on my TikTok video of the same name. I pulled the names into one place, looked up each profile, and noted what they do, where they are and how to book.</p>
+<p>Recommendations as of ${compiled}. The list isn't updated after that date. <a href="about.html">More about how it was made.</a></p>
+</div>
+<div>
+<h4>Before you book</h4>
+<p>A listing isn't an endorsement, review or guarantee, and I'm not affiliated with or paid by anyone on it. Details came from public profiles and may have changed. Confirm prices, location and policies directly with the stylist, and only pay deposits through their official booking link.</p>
+<p><a href="about.html#disclaimer">Full disclaimer.</a></p>
+</div>
+<div>
+<h4>Made by Gaju</h4>
+<ul>
+<li><a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok @gajunotfound</a></li>
+<li><a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram @gaju.jpeg</a></li>
+<li><a href="https://linktr.ee/gajunotfound" target="_blank" rel="noopener">Everything else</a></li>
+<li><a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">Buy me a coffee on Ko-fi</a></li>
+</ul>
+<p>If this list helped you find your person, a coffee is a nice thank you. It goes to me for putting the list together, not to the stylists.</p>
+</div>
+<div class="colophon">
+<span>&copy; 2026 Gaju (@gajunotfound). Share the link freely. Please don't republish the list without credit.</span>
+<span>hair.gajugatera.com</span>
+</div>
+</footer>
+</div>
+`;
+}
+
+// ---------- index.html ----------
+const main = S.filter(d => !d.alsoMentioned).sort(byRecs);
+const thin = S.filter(d => d.alsoMentioned).sort(byRecs);
+
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: TITLE,
+  description: DESC,
+  url: SITE + "/",
+  numberOfItems: S.length,
+  itemListElement: [...main, ...thin].map((d, i) => ({ "@type": "ListItem", position: i + 1, name: d.name, url: `${SITE}/#${d.id}` }))
+};
+
+let index = head({ title: `${TITLE} · a directory by Gaju`, desc: DESC, url: SITE + "/", extra: `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` });
+index += masthead("home");
+index += `<section class="hero">
+<div>
+<p class="kicker">A community list for Seattle and the Puget Sound</p>
+<h1>Where Black people are getting their hair done <em>in Seattle.</em></h1>
+</div>
+<div>
+<p class="intro">Every stylist, braider, loctician and barber people recommended in the comments on my video of the same name, in one searchable place. Filter by what you want done and where you live, then tap through to book.</p>
+<dl class="facts">
+<div class="fact"><b>${S.length}</b><span>stylists and shops</span></div>
+<div class="fact"><b>${styleChips.length}</b><span>specialties</span></div>
+<div class="fact"><b>${longDate(data.compiledOn).replace(/, \d{4}$/, "")}</b><span>recommendations as of ${data.compiledOn.slice(0, 4)}</span></div>
+</dl>
+<p class="byline">Compiled by Gaju · <a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a><a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">Ko-fi</a></p>
+</div>
+</section>
+<p class="notice"><b>A note before you scroll.</b> This is a list of what people recommended, not a review site. I'm not affiliated with anyone on it and can't vouch for bookings, deposits or results. Check each stylist's page before you pay anything.</p>
+
+<div class="tools" role="search" id="main">
+<div class="tools-row">
+<input class="field" id="q" type="search" placeholder="Search a name, handle, style or neighborhood" aria-label="Search stylists">
+<select class="field" id="area" aria-label="Area">${AREAS.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select>
+<select class="field" id="sort" aria-label="Sort"><option value="m">Most recommended</option><option value="n">A to Z</option></select>
+</div>
+<div class="tools-row"><span class="lbl">Style</span><div class="chips" id="styles">${styleChips.map(s => `<button type="button" class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(s)}</button>`).join("")}</div></div>
+<div class="tools-row"><span class="lbl">Also</span><div class="chips" id="extras">${EXTRAS.map(([v, t]) => `<button type="button" class="chip" data-e="${v}" aria-pressed="false">${esc(t)}</button>`).join("")}</div><span class="count" id="count">${S.length} stylists</span><button class="clear" id="clear" type="button" hidden>Clear filters</button></div>
+</div>
+
+<div class="section-head results-head">
+<h2>Recommended stylists</h2>
+<p>${main.length} stylists and shops with enough detail to say what they do and where. Most recommended first.</p>
+</div>
+<div class="grid" id="grid">
+${main.map(card).join("\n")}
+</div>
+<p class="empty" id="empty" hidden>No stylists match those filters. Try fewer styles or a different area.</p>
+
+<section id="thinSection">
+<div class="section-head">
+<h2>Also mentioned</h2>
+<p>People named these stylists in the comments, but there wasn't enough detail to say what they do or where. Check their page before booking.</p>
+</div>
+<div class="grid thin-grid" id="thin">
+${thin.map(card).join("\n")}
+</div>
+</section>
+`;
+index += footer();
+index += `<script src="assets/app.js" defer></script>
+</body>
+</html>
+`;
+fs.writeFileSync(path.join(ROOT, "index.html"), index);
+
+// ---------- about.html ----------
+let about = head({ title: `About · ${TITLE}`, desc: "How Gaju's Seattle hair directory was put together, what it is and isn't, and the full disclaimer.", url: SITE + "/about.html" });
+about += masthead("about");
+about += `<main class="prose">
+<h1>About this list</h1>
+<p class="lede">I made a TikTok asking where Black people in Seattle get their hair done. The comments filled up with names. This site is those names, organized.</p>
+
+<h2>How it was made</h2>
+<p>I went through every comment on the video, pulled out each stylist, salon and barber that was recommended, and looked up their public profile. For each one I noted what they do, where they work and how they take bookings, as it appeared on their page at the time. When several people named the same person, the listing says so.</p>
+<p>Stylists with a clear profile and location are in the main list. People who were named without enough detail to say what they do or where are under "Also mentioned." A few were only a name with no page I could find, so those link to a web search instead.</p>
+
+<h2>Is it updated?</h2>
+<p>No. The list reflects the comments as of ${compiled}. Recommendations added after that date aren't included, and details on each stylist's page may have changed since. Treat it as a starting point, then check the stylist's own page.</p>
+
+<h2>Who's behind it</h2>
+<p>I'm Gaju. I make videos on TikTok and work in product. You can find me on <a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok</a>, <a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>, or everywhere at <a href="https://linktr.ee/gajunotfound" target="_blank" rel="noopener">linktr.ee/gajunotfound</a>. If the list helped you find your person, you can <a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">buy me a coffee</a>. That goes to me for putting it together, not to the stylists.</p>
+
+<h2 id="disclaimer">Disclaimer</h2>
+<p>This site is a community list of recommendations collected from public comments on the video "Where Black people are getting their hair done in Seattle," as of ${compiled}. It is not updated after that date.</p>
+<p>A listing here is not an endorsement, review or guarantee. I am not affiliated with, paid by, or responsible for any stylist, salon or barber listed, or for any booking, deposit, payment, service or outcome. Details come from each stylist's public profile at the time and may have changed. Confirm prices, location, policies and availability directly with the stylist, and only pay deposits through their official booking link.</p>
+<p>"Recommended by X people" counts the comments that mentioned a stylist. It is not a rating.</p>
+<p>If you're listed here and want something corrected or removed, message me on <a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>.</p>
+</main>
+`;
+about += footer();
+about += `</body>\n</html>\n`;
+fs.writeFileSync(path.join(ROOT, "about.html"), about);
+
+// ---------- sitemap, robots, CNAME ----------
+fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>${SITE}/</loc></url>
+<url><loc>${SITE}/about.html</loc></url>
+</urlset>
+`);
+fs.writeFileSync(path.join(ROOT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.writeFileSync(path.join(ROOT, "CNAME"), "hair.gajugatera.com\n");
+
+console.log(`Built index.html (${main.length} + ${thin.length} stylists), about.html, sitemap.xml, robots.txt, CNAME`);
