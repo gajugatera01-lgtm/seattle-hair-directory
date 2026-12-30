@@ -22,6 +22,7 @@ const EXTRAS = [["ig", "On Instagram"], ["tt", "On TikTok"], ["mobile", "Travels
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const longDate = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 const compiled = longDate(data.compiledOn);
+const firstCompiled = longDate(data.firstCompiledOn || data.compiledOn);
 
 const used = new Set(S.flatMap(d => d.styles));
 const styleChips = STYLE_ORDER.filter(s => used.has(s));
@@ -113,7 +114,7 @@ function footer() {
 <li><a href="about.html">${FOLDER}<span>about<br>this list</span></a></li>
 </ul>
 <div class="small">
-<p>Every stylist here was recommended by someone in the comments on my TikTok video of the same name. I pulled the names into one place, looked up each profile, and noted what they do, where they are and how to book. Recommendations as of ${compiled}; the list isn't updated after that date.</p>
+<p>Every stylist here was recommended by someone in the comments on my TikTok video of the same name, or on its Instagram post. I pulled the names into one place, looked up each profile, and noted what they do, where they are and how to book. Comments collected through ${compiled}. The list isn't updated regularly.</p>
 <p>A listing isn't an endorsement, review or guarantee, and I'm not affiliated with or paid by anyone on it. Details came from public profiles and may have changed. Confirm prices, location and policies directly with the stylist, and only pay deposits through their official booking link. <a href="about.html#disclaimer">Full disclaimer.</a></p>
 <p>If this list helped you find your person, a coffee is a nice thank you. It goes to me for putting the list together, not to the stylists.</p>
 </div>
@@ -165,7 +166,7 @@ index += `<section class="hero" id="top">
 <li>i'm not affiliated with anyone on it</li>
 <li>i can't vouch for bookings, deposits or results</li>
 <li>check each stylist's page before you pay anything</li>
-<li>recommendations as of ${compiled.toLowerCase()}, not updated since</li>
+<li>last updated ${compiled.toLowerCase()}, not kept current after that</li>
 </ul>
 </article>
 </section>
@@ -220,13 +221,13 @@ about += `<section class="page-hero">
 <p>Stylists with a clear profile and location are in the main list. People who were named without enough detail to say what they do or where are under "Also mentioned." A few were only a name with no page I could find, so those link to a web search instead.</p>
 
 <h2>Is it updated?</h2>
-<p>No. The list reflects the comments as of ${compiled}. Recommendations added after that date aren't included, and details on each stylist's page may have changed since. Treat it as a starting point, then check the stylist's own page.</p>
+<p>Not regularly. It was first put together on ${firstCompiled} and last updated ${compiled}, from the comments on the TikTok video and on its Instagram post. Recommendations added after that date aren't included, and details on each stylist's page may have changed since. Treat it as a starting point, then check the stylist's own page.</p>
 
 <h2>Who's behind it</h2>
 <p>I'm Gaju. I make videos on TikTok and work in product. You can find me on <a href="https://www.tiktok.com/@gajunotfound" target="_blank" rel="noopener">TikTok</a>, <a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>, or everywhere at <a href="https://linktr.ee/gajunotfound" target="_blank" rel="noopener">linktr.ee/gajunotfound</a>. If the list helped you find your person, you can <a href="https://ko-fi.com/gajunotfound" target="_blank" rel="noopener">buy me a coffee</a>. That goes to me for putting it together, not to the stylists.</p>
 
 <h2 id="disclaimer">Disclaimer</h2>
-<p>This site is a community list of recommendations collected from public comments on the video "Where Black people are getting their hair done in Seattle," as of ${compiled}. It is not updated after that date.</p>
+<p>This site is a community list of recommendations collected from public comments on the video "Where Black people are getting their hair done in Seattle," as of ${compiled}. It is not updated regularly.</p>
 <p>A listing here is not an endorsement, review or guarantee. I am not affiliated with, paid by, or responsible for any stylist, salon or barber listed, or for any booking, deposit, payment, service or outcome. Details come from each stylist's public profile at the time and may have changed. Confirm prices, location, policies and availability directly with the stylist, and only pay deposits through their official booking link.</p>
 <p>"Recommended by X people" counts the comments that mentioned a stylist. It is not a rating.</p>
 <p>If you're listed here and want something corrected or removed, message me on <a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>.</p>
