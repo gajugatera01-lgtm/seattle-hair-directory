@@ -1,6 +1,6 @@
 {
-  "compiledOn": "2026-09-29",
-  "source": "Comments on the TikTok video \"Where Black people are getting their hair done in Seattle\" by @gajunotfound",
+  "compiledOn": "2026-12-29",
+  "source": "Comments on the TikTok video \"Where Black people are getting their hair done in Seattle\" by @gajunotfound, plus the Instagram post of the same video",
   "stylists": [
     {
       "id": "hair-by-ty",
@@ -63,7 +63,7 @@
         "Braids"
       ],
       "booking": "keeperofthecrowns.com",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "id": "katie-at-origin-salon-spa",
@@ -291,7 +291,7 @@
         "mobile",
         "budget"
       ],
-      "booking": "DM to book.",
+      "booking": "DM to book. Knotless and faux locs, home based.",
       "quote": "is a traveling stylist",
       "mentions": 1
     },
@@ -1472,6 +1472,278 @@
       ],
       "mentions": 1,
       "alsoMentioned": true
+    },
+    {
+      "id": "chann-hair",
+      "name": "CHANN",
+      "tiktok": "channhair",
+      "platform": "tt",
+      "area": "Tacoma & Pierce",
+      "location": "Tacoma",
+      "styles": [
+        "Wigs & installs",
+        "Hair loss & treatments",
+        "Bridal & events"
+      ],
+      "booking": "channhair.com",
+      "quote": "custom units and install services",
+      "mentions": 1
+    },
+    {
+      "id": "hm-hair-lab",
+      "name": "HM Hair Lab",
+      "instagram": "hm.hairlab",
+      "tiktok": "hm.hairlab",
+      "platform": "both",
+      "area": "Seattle",
+      "location": "Seattle · salon based",
+      "styles": [
+        "Braids",
+        "Wigs & installs"
+      ],
+      "booking": "DM on Instagram @hm.hairlab",
+      "quote": "for braids and wig installs!!!",
+      "mentions": 1
+    },
+    {
+      "id": "naylaniii-stylez",
+      "name": "Naylaniii Stylez",
+      "tiktok": "naylaniiistylez",
+      "platform": "tt",
+      "area": "Seattle",
+      "location": "Seattle · home based",
+      "styles": [
+        "Braids",
+        "Locs",
+        "Sew-ins & weaves",
+        "Color"
+      ],
+      "booking": "Book through her TikTok bio. Licensed cosmetologist.",
+      "mentions": 1
+    },
+    {
+      "id": "selena-got-stylez",
+      "name": "Selena (Seattle Braider)",
+      "tiktok": "selenagotstylez",
+      "platform": "tt",
+      "area": "Seattle",
+      "location": "Seattle",
+      "styles": [
+        "Braids",
+        "Sew-ins & weaves"
+      ],
+      "booking": "selenagotstylez.glossgenius.com. Braids, ponytails, sew-ins, quick weaves.",
+      "mentions": 1
+    },
+    {
+      "id": "mars-the-stylist",
+      "name": "Mars the Stylist",
+      "tiktok": "marsstylessyou",
+      "platform": "tt",
+      "area": "Tacoma & Pierce",
+      "location": "Tacoma · home based, also travels",
+      "styles": [
+        "Braids",
+        "Locs"
+      ],
+      "tags": [
+        "mobile"
+      ],
+      "booking": "Booking link in her Instagram bio · text (253) 802-0165. Known for miracle knots and boho braids.",
+      "mentions": 1
+    },
+    {
+      "id": "the-curly-godmother-drea",
+      "name": "The Curly Godmother (Drea)",
+      "tiktok": "drea_k_bonita",
+      "platform": "tt",
+      "area": "Tacoma & Pierce",
+      "location": "The Kennedy Collective (253 area)",
+      "styles": [
+        "Curly cuts",
+        "Color",
+        "Natural & curly care",
+        "Hair loss & treatments",
+        "Extensions"
+      ],
+      "booking": "book.kennedycollective253.com/book",
+      "quote": "texture conscious hairstylist",
+      "mentions": 1
+    },
+    {
+      "id": "venust-hairstyles",
+      "name": "Venust Hairstyles",
+      "tiktok": "venust.hairstyles",
+      "platform": "tt",
+      "area": "North",
+      "location": "Lynnwood, also serves Seattle",
+      "styles": [
+        "Braids",
+        "Kids"
+      ],
+      "tags": [
+        "budget"
+      ],
+      "booking": "venusthairstyles.booksy.com. Knotless, boho, stitch and kids' styles.",
+      "quote": "she's in lynnwood, but prices are *chef's kiss*",
+      "mentions": 1
+    },
+    {
+      "id": "get-beautied-salon-agnes",
+      "name": "Get Beautied Salon (Agnes)",
+      "platform": "search",
+      "area": "Eastside",
+      "location": "Bellevue (per a directory listing)",
+      "styles": [
+        "Natural & curly care",
+        "Hair loss & treatments"
+      ],
+      "searchQuery": "Get Beautied Salon Agnes Bellevue WA",
+      "quote": "does the L'Oréal treatment… keeps your curls, just loosens the pattern and removes the frizz. Expensive but I SWEAR by it",
+      "mentions": 1
+    },
+    {
+      "id": "pkb-seattle-braider",
+      "name": "PKB | Seattle Braider (Purity K)",
+      "instagram": "purity_k_beauty",
+      "tiktok": "pu.ri.ty_k",
+      "platform": "both",
+      "area": "Seattle",
+      "location": "Capitol Hill",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "puritykbeauty.as.me",
+      "quote": "in Cap Hill",
+      "mentions": 1
+    },
+    {
+      "id": "the-doll-stylist",
+      "name": "The Doll Stylist",
+      "instagram": "thedollstylist_",
+      "platform": "ig",
+      "area": "Tacoma & Pierce",
+      "location": "Tacoma / Puyallup · home based",
+      "styles": [
+        "Wigs & installs"
+      ],
+      "booking": "DM to book on Instagram. Wig installs only, hair on hand.",
+      "quote": "Will be worth the drive Every Damn Time",
+      "mentions": 1
+    },
+    {
+      "id": "joy-watts-omnijoyous",
+      "name": "Joy Watts (Omnijoyous)",
+      "instagram": "omnijoyous",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Location not in bio",
+      "styles": [
+        "Braids"
+      ],
+      "booking": "DM for inquiries. Braider and hair artist, commissions open.",
+      "quote": "Y'all need to go see my girl",
+      "mentions": 1
+    },
+    {
+      "id": "mr-naturalz",
+      "name": "Mr. Naturalz",
+      "instagram": "mrnaturalz",
+      "platform": "ig",
+      "area": "South King County",
+      "location": "Renton · 334 Wells Ave S, Suite D",
+      "styles": [
+        "Natural & curly care",
+        "Locs",
+        "Braids",
+        "Men's styles"
+      ],
+      "booking": "Book online at mrnaturalz.com",
+      "quote": "award-winning Seattle natural hair salon",
+      "mentions": 1
+    },
+    {
+      "id": "atelier-tresse",
+      "name": "Atelier Tressé",
+      "instagram": "atelier_tresse",
+      "platform": "ig",
+      "area": "Mobile",
+      "location": "Seattle · comes to you",
+      "styles": [
+        "Braids"
+      ],
+      "tags": [
+        "mobile"
+      ],
+      "booking": "Book through the link in her Instagram bio.",
+      "quote": "sleek long lasting braids, protective styles, neat parts",
+      "mentions": 1
+    },
+    {
+      "id": "kiaj-hair",
+      "name": "KiaJ Hair",
+      "platform": "search",
+      "area": "Seattle",
+      "location": "Capitol Hill · 401 Broadway E (per Booksy)",
+      "styles": [
+        "Sew-ins & weaves",
+        "Wigs & installs",
+        "Silk press & blowouts"
+      ],
+      "searchQuery": "KiaJHair Seattle",
+      "booking": "kiajhair.com",
+      "mentions": 1
+    },
+    {
+      "id": "dkbraided",
+      "name": "@dkbraided",
+      "platform": "search",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [
+        "Braids"
+      ],
+      "searchQuery": "dkbraided braids tiktok",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "syville",
+      "name": "@syville",
+      "platform": "search",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "searchQuery": "syville hair stylist Seattle tiktok",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "zennyhair",
+      "name": "@zennyhair",
+      "instagram": "zennyhair",
+      "platform": "ig",
+      "area": "Not listed",
+      "location": "Only a handle in the comments",
+      "styles": [],
+      "quote": "will get you right!",
+      "mentions": 1,
+      "alsoMentioned": true
+    },
+    {
+      "id": "joyjoy-imlord-joy",
+      "name": "JoyJoy (@imlord_joy)",
+      "tiktok": "imlord_joy",
+      "platform": "tt",
+      "area": "Not listed",
+      "location": "Personal account, no booking info",
+      "styles": [
+        "Braids"
+      ],
+      "quote": "staysss getting my braids right!!!",
+      "mentions": 1,
+      "alsoMentioned": true
     }
-  ]
+  ],
+  "firstCompiledOn": "2026-09-29"
 }
