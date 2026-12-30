@@ -1111,11 +1111,11 @@
     },
     {
       "id": "fulera",
-      "name": "Fulera",
-      "instagram": "the_sherub",
+      "name": "Fulera (Atelier Tressé)",
+      "instagram": "atelier_tresse",
       "platform": "ig",
       "area": "Mobile",
-      "location": "Mobile braider, comes to you",
+      "location": "Seattle · comes to you",
       "styles": [
         "Braids"
       ],
@@ -1123,9 +1123,9 @@
         "mobile",
         "budget"
       ],
-      "booking": "Business line: +1 (253) 413-7189",
+      "booking": "Book through the link in her Instagram bio, or text the business line +1 (253) 413-7189. Personal page: @the_sherub.",
       "quote": "I try any hairstyle I think of from her",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "id": "meklit-hair-salon-helen",
@@ -1660,23 +1660,6 @@
       ],
       "booking": "Book online at mrnaturalz.com",
       "quote": "award-winning Seattle natural hair salon",
-      "mentions": 1
-    },
-    {
-      "id": "atelier-tresse",
-      "name": "Atelier Tressé",
-      "instagram": "atelier_tresse",
-      "platform": "ig",
-      "area": "Mobile",
-      "location": "Seattle · comes to you",
-      "styles": [
-        "Braids"
-      ],
-      "tags": [
-        "mobile"
-      ],
-      "booking": "Book through the link in her Instagram bio.",
-      "quote": "sleek long lasting braids, protective styles, neat parts",
       "mentions": 1
     },
     {
