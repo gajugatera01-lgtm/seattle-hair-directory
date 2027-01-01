@@ -59,7 +59,7 @@ ${styles}${quote}${book}${warn}<div class="links">${links(d)}</div>
 </article>`;
 }
 
-function head({ title, desc, url, extra = "" }) {
+function head({ title, desc, url, extra = "", skip = "Skip to the list" }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -83,7 +83,8 @@ function head({ title, desc, url, extra = "" }) {
 <link rel="stylesheet" href="assets/styles.css?v=${CSS_V}">
 ${extra}</head>
 <body>
-<a class="skip" href="#main">Skip to the list</a>
+<script>document.documentElement.classList.add("js")</script>
+<a class="skip" href="#main">${skip}</a>
 <div class="sky" aria-hidden="true"></div>
 <div class="wrap">
 `;
@@ -143,7 +144,8 @@ const jsonld = {
 
 let index = head({ title: `${TITLE} · a directory by Gaju`, desc: DESC, url: SITE + "/", extra: `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` });
 index += masthead("home");
-index += `<section class="hero" id="top">
+index += `<main>
+<section class="hero" id="top">
 <h1><span>where <em class="hl">Black people</em></span><span>are getting their hair done in <em class="it">Seattle.</em></span></h1>
 <p class="sub">coming straight from ${SEL("Seattle natives")} in one searchable list</p>
 <a class="scroll" href="#start">scroll<b></b></a>
@@ -175,14 +177,14 @@ index += `<section class="hero" id="top">
 <h2 class="h2">the <em class="hl">list</em></h2>
 </div>
 
-<div class="tools" role="search" id="main">
+<div class="tools" role="search" id="main" tabindex="-1">
 <div class="tools-row">
 <input class="field" id="q" type="search" placeholder="search a name, handle, style or neighborhood" aria-label="Search stylists">
 <select class="field" id="area" aria-label="Area">${AREAS.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select>
 <select class="field" id="sort" aria-label="Sort"><option value="m">Most recommended</option><option value="n">A to Z</option></select>
 </div>
 <div class="tools-row"><span class="lbl">style</span><div class="chips" id="styles">${styleChips.map(s => `<button type="button" class="chip" data-s="${esc(s)}" aria-pressed="false">${esc(s)}</button>`).join("")}</div></div>
-<div class="tools-row"><span class="lbl">also</span><div class="chips" id="extras">${EXTRAS.map(([v, t]) => `<button type="button" class="chip" data-e="${v}" aria-pressed="false">${esc(t)}</button>`).join("")}</div><span class="count" id="count">${S.length} stylists</span><button class="clear" id="clear" type="button" hidden>clear filters</button></div>
+<div class="tools-row"><span class="lbl">also</span><div class="chips" id="extras">${EXTRAS.map(([v, t]) => `<button type="button" class="chip" data-e="${v}" aria-pressed="false">${esc(t)}</button>`).join("")}</div><span class="count" id="count" role="status" aria-live="polite" aria-atomic="true">${S.length} stylists</span><button class="clear" id="clear" type="button" hidden>clear filters</button></div>
 </div>
 
 <div class="grid" id="grid" style="margin-top:18px">
@@ -199,6 +201,7 @@ ${main.map(card).join("\n")}
 ${thin.map(card).join("\n")}
 </div>
 </section>
+</main>
 `;
 index += footer();
 index += `<script src="assets/app.js?v=${JS_V}" defer></script>
@@ -208,12 +211,12 @@ index += `<script src="assets/app.js?v=${JS_V}" defer></script>
 fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
 // ---------- about.html ----------
-let about = head({ title: `About · ${TITLE}`, desc: "How Gaju's Seattle hair directory was put together, what it is and isn't, and the full disclaimer.", url: SITE + "/about.html" });
+let about = head({ title: `About · ${TITLE}`, desc: "How Gaju's Seattle hair directory was put together, what it is and isn't, and the full disclaimer.", url: SITE + "/about.html", skip: "Skip to content" });
 about += masthead("about");
 about += `<section class="page-hero">
 <h1>about this <em class="hl">list</em></h1>
 </section>
-<main class="prose reveal">
+<main class="prose reveal" id="main" tabindex="-1">
 <p class="lede">I made a TikTok asking where Black people in Seattle get their hair done. The comments filled up with names. This site is those names, organized.</p>
 
 <h2>How it was made</h2>
@@ -230,7 +233,8 @@ about += `<section class="page-hero">
 <p>This site is a community list of recommendations collected from public comments on the video "Where Black people are getting their hair done in Seattle," as of ${compiled}. It is not updated regularly.</p>
 <p>A listing here is not an endorsement, review or guarantee. I am not affiliated with, paid by, or responsible for any stylist, salon or barber listed, or for any booking, deposit, payment, service or outcome. Details come from each stylist's public profile at the time and may have changed. Confirm prices, location, policies and availability directly with the stylist, and only pay deposits through their official booking link.</p>
 <p>"Recommended by X people" counts the comments that mentioned a stylist. It is not a rating.</p>
-<p>If you're listed here and want something corrected or removed, message me on <a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>.</p>
+<p>Booking details, including any phone numbers and email addresses, were copied from each stylist's own public page or post. Nothing about visitors is collected: the site has no forms, accounts, cookies or analytics.</p>
+<p>If you're listed here and want something corrected or removed, including a phone number or email, message me on <a href="https://www.instagram.com/gaju.jpeg/" target="_blank" rel="noopener">Instagram</a>.</p>
 </main>
 `;
 about += footer();
